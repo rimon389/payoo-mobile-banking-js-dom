@@ -9,7 +9,7 @@ document.getElementById("login-btn").addEventListener("click",function(){
 
     if(inputValue=='01234567890' && passValue=='1234'){
         alert("login success")
-        window.location.assign("/homePage.html")
+        window.location.assign("./homePage.html")
     }
     else{
         alert("login failed")
